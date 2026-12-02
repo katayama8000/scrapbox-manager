@@ -10,7 +10,7 @@ jobs:
   call-reusable:
     uses: ./.github/workflows/cli_runner.yml
     with:
-      cli_command: count-pages
+      cli_command: countAllPages
       schedule_title: "Monthly Page Count"
       color: "#00FF00"
     secrets: inherit
